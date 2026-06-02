@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>verificatoion</title>
+    <style>
+        div.center{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+        }
+        h1{
+            background-color: rgb(0, 170, 255);
+            color:white;
+            width: 100%;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="center">
+        Username:<input type="text" name="Your_name" id="username">
+    </div>
+    <div class="center">
+        Password: <input type="password" name="Your_password" id="password">
+    </div>
+    <div class="center"><h1 id="Welcome"></h1></div>
+    <P id="doiknowyou"></P>
+    <script lang="javascript">
+        let username, password;
+// Assuming you want to handle the Enter key press event for the password field
+document.getElementById(`password`).addEventListener('keydown', function(event) {
+    // Check if the Enter key is pressed
+    if (event.key === 'Enter') {
+        // Prevent the default form submission behavior
+        event.preventDefault();
+        
+        // Get the values of username and password
+        username = document.getElementById(`username`).value;
+        password = document.getElementById(`password`).value;
+        
+        // Check if the username and password match
+        if (username === 'Harsh') {
+            if (password === "Hv@160106") {
+                document.getElementById(`Welcome`).textContent = `Welcome Harsh`;
+            } else {
+                document.getElementById(`Welcome`).textContent = `The password is wrong`;
+            }
+        } else {
+            document.getElementById(`Welcome`).textContent = `Wrong Username`;
+            document.getElementById(`doiknowyou`).textContent = `Do I know You`;
+        }
+    }
+});
+    </script>
+</body>
+</html>

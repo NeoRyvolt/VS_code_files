@@ -1,0 +1,47 @@
+div.head{
+    background-color: black;
+    color: white;
+    height: 10vh;
+}
+nav{
+    height: 100%;
+    width: 100%;
+}
+ul{
+    list-style: none;
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    overflow: none;
+}
+li{
+    display: inline;
+    border-top: none;
+    border-bottom:none;
+    border-right: 5px;
+    border-left: 5px;
+    padding: 2%;
+}
+li.menu{
+    background-color: white;
+    height: 70%;
+    width: 10%;
+    margin-left: 2%;
+    margin-right: 2%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(90deg);
+}
+div.line{
+    padding: 0;
+    margin: 0;
+    border: 0;
+    transform: rotate(90deg);
+    display: inline-block;
+    height: 25%;
+    width: 300%;
+    background-color: black;
+}

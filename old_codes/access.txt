@@ -1,0 +1,7 @@
+okay so we were doing this"so I want to make something with MS Acess and MS Excel which can store the items names their prices their quantity in stock and also be able to access that information for making bills and reciepts also which can tabulate the monthly sales record and also keep record of customers debt add the entry automatically when they purchase something I also want it to be able to deduct items from the current stock automatically whenever a purchase is made. I want to do this thing step by step so give me the first step and after we finish that only then we will move on to the next one" and we did these"
+Step 1: Create the Item List Table in MS Access
+Step 2: Create a Form for Easy Data Entry
+Step 3: Set Up a Query to Manage Stock Levels
+Step 4: Create a Sales Table in MS Access
+Step 5: Create the Customer Table in MS Access
+<img id="dimg_19" src="https://www.google.com/url?sa=i&url=https%3A%2F%2Fcharacterdesignreferences.com%2Fart-of-animation-1%2Fart-of-doraemon&psig=AOvVaw02c6V0ha2fnQw2bTY0DU1Q&ust=1724000248531000&source=images&cd=vfe&opi=89978449&ved=0CBEQjRxqFwoTCNjgxMW__IcDFQAAAAAdAAAAABAE" class="YQ4gaf wA1Bge" height="160" style="margin-left:-84px" width="353" alt="" data-csiid="wdXAZrCFKOmMseMP28CgiAU_5" data-atf="0">

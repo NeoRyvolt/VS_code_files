@@ -1,0 +1,11 @@
+parent(kit,tom).
+parent(tom,bob).
+parent(kit,rosa).
+
+cat(brad).
+cat(whiskers).
+
+likes(X,fish) :- cat(X).
+
+
+
